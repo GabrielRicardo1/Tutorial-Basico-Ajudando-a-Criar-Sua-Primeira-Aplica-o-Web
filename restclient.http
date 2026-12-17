@@ -5,7 +5,7 @@ Content-Type: application/json
 
 {
     "name": "john da silva",
-    "email": "EMAILBOST@BOL.COM"
+    "email": "john@exemplo.com"
 }
 
 #### modifica o usuário
@@ -15,7 +15,7 @@ Content-Type: application/json
 
 {
     "name": "Joãozinho diferente",
-    "email": "mlkeditado@gmail.com"
+    "email": "editado@exemplo.com"
 }
 
 #### deleta o usuario de acordo com o ID selecionado

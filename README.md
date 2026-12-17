@@ -110,7 +110,7 @@ Logo ao executar o comando, aparecerá uma aba no canto inferior direito. você 
 
 Caso tenha fechado a aba, para abrir basta abrir o terminal `Ctrl + '`, ir até a aba de `portas` arrastar o cursor do mouse e apertar no botão de um globo (o ícone só aparece quando o mouse estiver em cima!). como na imagem abaixo:
 <div style="display: inline_block"><br/>
-   <img align="center" alt="C" src="src/ignore/navegadorburrao.png" />
+   <img align="center" alt="C" src="src/ignore/navegador-portas.png" />
 </div>
 
 # `6.`Configurando Banco de dados:
@@ -191,7 +191,7 @@ Content-Type: application/json
 
 {
     "name": "fulaninho beltrano",
-    "email": "literalmentequaluqerbosta@gmail.com"
+    "email": "fulaninho@exemplo.com"
 }
 
 ```
@@ -300,7 +300,7 @@ Content-Type: application/json
 
 {
     "name": "edite como quiser",
-    "email": "editecomoquiserr@gmail.com"
+    "email": "editado@exemplo.com"
 }
 
 ####
